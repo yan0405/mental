@@ -1,0 +1,32 @@
+app:
+  name: languo-psychology-api
+  env: development
+
+http:
+  host: 0.0.0.0
+  port: 8080
+
+jwt:
+  secret: change-me-in-production
+  access_token_ttl: 7200
+  refresh_token_ttl: 604800
+
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  user: languo
+  password: languo_password
+  database: languo
+  max_open_conns: 20
+  max_idle_conns: 5
+
+redis:
+  enabled: false
+  addr: 127.0.0.1:6379
+  password: ""
+  db: 0
+
+wechat:
+  app_id: ""
+  app_secret: ""

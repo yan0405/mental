@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/assessment/index",
+      "style": {
+        "navigationBarTitleText": "测评中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/assessment/question",
+      "style": {
+        "navigationBarTitleText": "心理测评",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/assessment/complete",
+      "style": {
+        "navigationBarTitleText": "测评完成",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/report/index",
+      "style": {
+        "navigationBarTitleText": "我的报告",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/report/history",
+      "style": {
+        "navigationBarTitleText": "历史报告",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/resources/index",
+      "style": {
+        "navigationBarTitleText": "心理资源",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/resources/detail",
+      "style": {
+        "navigationBarTitleText": "资源详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/consultation/index",
+      "style": {
+        "navigationBarTitleText": "咨询预约",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "心理测评",
+    "navigationBarBackgroundColor": "#f7f9ff",
+    "backgroundColor": "#f4f7ff",
+    "maxWidth": 390
+  }
+}
